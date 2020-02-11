@@ -10,7 +10,15 @@ If any faults seem to be linked to component performance it can request a shutdo
 
 This component must follow this below:
 
-
+| Error Topics      | Email | Whatsapp | Action if NN  | 
+|:-----------------:|:-----:|---------:|:-------------:|
+| Failure Network   |   Y   |    N     |               |
+| Failure Database  |   Y   |    N     |               |  
+| Failure Component |   Y   |    N     |               | 
+| Motion  Detected  |   Y   |    Y     |               |  
+| Failure Access    |   Y   |    Y     |               |
+| Failure Camera    |   N   |    N     | Request Power |  
+| Issue Notice      |   N   |    N     | Request Power |  
 
 1. If multiple topics above level 3 are received within one minute then the component must publish an event of excessive faults occurring.
 1. The sms and email address will be provided in installation files detailed in the installation requirements.
