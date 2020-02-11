@@ -16,3 +16,12 @@ This component must follow this below:
 1. The sms and email address will be provided in installation files detailed in the installation requirements.
 1. If the servers are unavailable for up to 10 seconds the component must publish an event topic then wait for up to 30 seconds for a Failure Network topic, if none is received it must retry the server. This must be repeated 3 times.
 1. If a monitor state topic is received then the component must not deal with monitoring and reporting motion detected faults to the operator if the state is OFF, if the state was already off then delete received topic. If the state is ON, switch back on motion reporting if motion detected is received.
+
+## Interface
+
+| Subscribe Topics | Publish Topics     |
+| ---------        |:------------------:|
+| Failure (*)      | Power Request      |
+| Motion Detected  | Event (FH)         |
+| Issue Notice     |                    |
+| Monitor State    |                    |
