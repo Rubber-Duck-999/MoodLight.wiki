@@ -16,7 +16,7 @@ This component must follow this below:
 | Failure Database  |   Y   |    N     |               |  
 | Failure Component |   Y   |    N     |               | 
 | Motion  Detected  |   Y   |    Y     |               |  
-| Failure Access    |   Y   |    Y     |               |
+| Failure Access    |   Y   |    N     |               |
 | Failure Camera    |   N   |    N     | Request Power |  
 | Issue Notice      |   N   |    N     | Request Power |  
 
