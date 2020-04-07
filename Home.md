@@ -14,11 +14,10 @@ This component must follow this below:
 |:-----------------:|:-----:|---------:|:-------------:|
 | Failure Network   |   Y   |    N     |               |
 | Failure Database  |   Y   |    N     |               |  
-| Failure Component |   Y   |    N     |               | 
+| Failure Component |   Y   |    N     | Request Power | 
 | Motion  Detected  |   Y   |    Y     |               |  
 | Failure Access    |   Y   |    N     |               |
-| Failure Camera    |   N   |    N     | Request Power |  
-| Issue Notice      |   N   |    N     | Request Power |  
+| Failure Camera    |   N   |    N     | Request Power |   
 
 1. If multiple topics above level 3 are received within one minute then the component must publish an event of excessive faults occurring.
 1. The sms and email address will be provided in installation files detailed in the installation requirements.
@@ -31,5 +30,4 @@ This component must follow this below:
 | ---------        |:------------------:|
 | Failure (*)      | Power Request      |
 | Motion Detected  | Event (FH)         |
-| Issue Notice     |                    |
 | Monitor State    |                    |
