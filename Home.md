@@ -31,3 +31,8 @@ This component must follow this below:
 | Failure (*)      | Power Request      |
 | Motion Detected  | Event (FH)         |
 | Monitor State    |                    |
+
+## Events
+
+* Email server inaccessible
+* Motion state changed
