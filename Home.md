@@ -18,7 +18,7 @@ This component must follow this below:
 | Motion  Detected  |   Y   |               |  
 | Failure Access    |   Y   |               |
 | Failure Camera    |   N   | Request Power | 
-| Device Discovered |   Y   |               | 
+| Device Found      |   Y   |               | 
 
 1. If multiple topics above level 3 are received within one minute then the component must publish an event of excessive faults occurring.
 1. The sms and email address will be provided in installation files detailed in the installation requirements.
@@ -32,7 +32,7 @@ This component must follow this below:
 | Failure (*)       | Power Request      |
 | Motion Detected   | Event (FH)         |
 | Monitor State     |                    |
-| Device Discovered |                    |
+| Device Found      |                    |
 
 ## Events
 
