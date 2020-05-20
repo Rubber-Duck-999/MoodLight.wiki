@@ -38,3 +38,8 @@ This component must follow this below:
 
 * Email server inaccessible
 * Motion state changed
+
+## Status FH
+
+* Daily Faults
+* Most common fault
