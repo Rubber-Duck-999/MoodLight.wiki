@@ -31,7 +31,7 @@ This component must follow this below:
 | ------------------|:------------------:|
 | Failure (*)       | Power Request      |
 | Motion Detected   | Event (FH)         |
-| Monitor State     |                    |
+| Monitor State     | Status (FH)        |
 | Device Found      |                    |
 
 ## Events
