@@ -10,15 +10,15 @@ If any faults seem to be linked to component performance it can request a shutdo
 
 This component must follow this below:
 
-| Error Topics      | Email | Action if N   | 
-|:-----------------:|:-----:|--------------:|
-| Failure Network   |   Y   |               |
-| Failure Database  |   Y   |               |  
-| Failure Component |   N   | Request Power | 
-| Motion  Detected  |   Y   |               |  
-| Failure Access    |   Y   |               |
-| Failure Camera    |   N   | Request Power | 
-| Device Found      |   Y   |               | 
+| Error Topics      | Email |
+|:-----------------:|:-----:|
+| Failure Network   |   Y   |
+| Failure Database  |   Y   |  
+| Failure Component |   Y   |
+| Motion  Detected  |   Y   | 
+| Failure Access    |   Y   |
+| Failure Camera    |   Y   |
+| Device Found      |   Y   |
 
 1. If multiple topics above level 3 are received within one minute then the component must publish an event of excessive faults occurring.
 1. The sms and email address will be provided in installation files detailed in the installation requirements.
@@ -29,9 +29,9 @@ This component must follow this below:
 
 | Subscribe Topics  | Publish Topics     |
 | ------------------|:------------------:|
-| Failure (*)       | Power Request      |
+| Failure (*)       | Status (FH)        |
 | Motion Detected   | Event (FH)         |
-| Monitor State     | Status (FH)        |
+| Monitor State     |                    |
 | Device Found      |                    |
 
 ## Events
