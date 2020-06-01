@@ -34,8 +34,8 @@ This component must follow this below:
 
 ## Events
 
-* Email server inaccessible - Event ID 1
-* Motion state changed - Event ID 2
+* Email server inaccessible - FH1
+* Motion state changed - FH2
 
 ## Status FH
 
