@@ -31,6 +31,7 @@ This component must follow this below:
 | Motion Detected   | Event (FH)         |
 | Monitor State     |                    |
 | Device Found      |                    |
+| GUID.Update       |                    |
 
 ## Events
 
